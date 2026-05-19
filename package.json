@@ -1,0 +1,17 @@
+{
+  "name": "construction-erp",
+  "version": "1.0.0",
+  "description": "Smart Construction Management ERP landing page with contact form backend.",
+  "main": "server/server.js",
+  "scripts": {
+    "install:all": "npm install && npm install --prefix client && npm install --prefix server",
+    "client": "npm run dev --prefix client",
+    "server": "npm start --prefix server",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "build:client": "npm run build --prefix client",
+    "start": "npm start --prefix server"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
